@@ -1,16 +1,27 @@
-# React + Vite
+This is a modern and fully responsive Restaurant Website built using React.js, Vite, and Tailwind CSS.
+The project showcases a clean and attractive user interface for a restaurant, including sections like Hero, Menu, About, and Contact.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The website is designed to provide a smooth user experience with responsive layouts, modern UI components, and fast performance using Vite.
 
-Currently, two official plugins are available:
+Key features of this project include a responsive navigation bar with a mobile hamburger menu, smooth scrolling between sections, visually appealing food cards with images, and a fully responsive design that works across all devices.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Tech Stack:
+React.js, Vite, Tailwind CSS, JavaScript, HTML5, CSS3
 
-## React Compiler
+This project demonstrates front-end development skills such as component-based architecture, responsive design, UI styling with Tailwind CSS, and deployment using Vercel.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Tech Stack:
+- React.js
+- Vite
+- Tailwind CSS
+- JavaScript
 
-## Expanding the ESLint configuration
+Features:
+- Responsive Navbar with Hamburger Menu
+- Smooth Scroll Navigation
+- Modern Food Menu UI
+- Fully Responsive Design
+- Fast Build with Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Live Demo:
+https://your-vercel-link.vercel.app
